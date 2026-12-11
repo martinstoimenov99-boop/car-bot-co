@@ -516,7 +516,9 @@ test.describe("case studies", () => {
     await page.goto("/en/case-studies/autoselect-europe");
     await expect(page.getByRole("complementary", { name: "At a glance" })).toContainText("€10,000+");
     for (const name of ["The challenge", "The solution", "The results", "In their words"])
-      await expect(page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name })).toBeAttached();
+      await expect(
+        page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name }),
+      ).toBeAttached();
     await expect(page.locator("blockquote")).toContainText("limited by the countries and languages");
     await expect(page.getByText("As reported by the dealer")).toBeVisible();
     const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
@@ -548,5 +550,18 @@ test.describe("case studies", () => {
     const xml = await page.content();
     expect(xml).toContain("/en/case-studies/auto-plac-vardar");
     expect(xml).toContain("/mk/case-studies</loc>");
+  });
+
+  test("dealer names: moving band on the homepage, full list on the archive", async ({ page }) => {
+    await page.goto("/en");
+    const band = page.getByTestId("dealer-names");
+    await expect(band).toContainText("Dealers testing Car Bot");
+    // 40 names, each in the visible list once (the duplicate copy for the loop is aria-hidden).
+    await expect(band.locator('li:not([aria-hidden="true"])')).toHaveCount(40);
+    await expect(band.getByRole("link")).toHaveCount(0);
+    await page.goto("/mk/case-studies");
+    const cloud = page.getByRole("list", { name: "Автокуќи што го тестираат Car Bot" });
+    await expect(cloud.getByRole("listitem")).toHaveCount(40);
+    await expect(cloud).toContainText("Zentro - Uvozni Avtomobili");
   });
 });

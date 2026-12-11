@@ -963,6 +963,11 @@
       "ctaTitle": "Vaše pretrage. Vaša prva poruka. Pre svih ostalih.",
       "ctaText": "Pošaljite nam jedan link pretrage koji već koristite. Testiramo ga besplatno i pokazujemo Vam šta bi Car Bot poslao.",
       "ctaButton": "Pokrenite besplatan test"
+    },
+    "network": {
+      "label": "Auto-kuće koje testiraju Car Bot",
+      "archiveTitle": "Auto-kuće koje trenutno testiraju Car Bot",
+      "archiveNote": "Auto-kuće i uvoznici koji sa nama testiraju delove Car Bota. Navedeni uz njihovu dozvolu."
     }
   }
 }

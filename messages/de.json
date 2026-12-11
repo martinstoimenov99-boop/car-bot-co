@@ -966,6 +966,11 @@
       "ctaTitle": "Ihre Suchen. Ihre erste Nachricht. Vor allen anderen.",
       "ctaText": "Schicken Sie uns einen Suchlink, den Sie schon nutzen. Wir testen ihn kostenlos und zeigen Ihnen, was Car Bot gesendet hätte.",
       "ctaButton": "Kostenlosen Test starten"
+    },
+    "network": {
+      "label": "Händler, die Car Bot testen",
+      "archiveTitle": "Händler, die Car Bot gerade testen",
+      "archiveNote": "Autohäuser und Importeure, die Teile von Car Bot mit uns testen. Genannt mit ihrer Erlaubnis."
     }
   }
 }

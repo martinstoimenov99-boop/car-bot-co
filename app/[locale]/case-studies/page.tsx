@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Eyebrow } from "@/components/ui/Section";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Arrow, Bracket, CountryBadge } from "@/components/case-studies/Bits";
+import { DealerCloud } from "@/components/home/DealerNames";
 import { CaseCta } from "@/components/case-studies/CaseCta";
 import { displayName, getCaseStudies, pad2 } from "@/content/case-studies";
 import { localizedUrl, pageMetadata } from "@/lib/seo";
@@ -111,6 +112,8 @@ export default async function CaseStudiesPage({ params }: Props) {
           </ol>
           <p className="text-fine mt-6 mb-0 max-w-[760px] text-[13px]">{t("disclaimer")}</p>
         </section>
+
+        <DealerCloud />
 
         <CaseCta />
       </main>

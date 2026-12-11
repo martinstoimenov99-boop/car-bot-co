@@ -961,6 +961,11 @@
       "ctaTitle": "Kërkimet tuaja. Mesazhi juaj i parë. Para të gjithëve.",
       "ctaText": "Na dërgoni një link kërkimi që e përdorni tashmë. E testojmë falas dhe ju tregojmë çfarë do të kishte dërguar Car Bot.",
       "ctaButton": "Nisni testin falas"
+    },
+    "network": {
+      "label": "Tregtarë që testojnë Car Bot",
+      "archiveTitle": "Tregtarë që po testojnë Car Bot tani",
+      "archiveNote": "Autosallone dhe importues që testojnë pjesë të Car Bot me ne. Të përmendur me lejen e tyre."
     }
   }
 }

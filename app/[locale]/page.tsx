@@ -18,6 +18,7 @@ import {
   Safety,
 } from "@/components/home/Sections";
 import { FreeTestSection, Pricing, RoiSection } from "@/components/home/Interactive";
+import { DealerMarquee } from "@/components/home/DealerNames";
 import { HomeCaseStudies } from "@/components/case-studies/HomeCaseStudies";
 import { LeadFlowProvider } from "@/components/forms/LeadFlow";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -45,6 +46,7 @@ export default async function HomePage({ params }: Props) {
         <Hero />
         <Ticker />
         <Missing />
+        <DealerMarquee />
         <Morning />
         <HomeCaseStudies />
         <FreeTestSection />

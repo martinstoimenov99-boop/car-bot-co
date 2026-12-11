@@ -126,6 +126,10 @@ To add a case study: add an entry to `meta.ts`, write the English copy, then the
 
 **Guardrails:** euro figures are always labelled "as reported by the dealer", with the disclaimer under each list and page. The trust strip uses plain text names, **not logos**. Only add a logo the dealer sent you and agreed to show.
 
+### Dealer names ("Dealers testing Car Bot")
+
+`content/dealers.ts` holds the names of dealerships testing parts of Car Bot that agreed **in writing** to be named. They appear as two slowly moving rows under "What you're missing" on the homepage, and as one paragraph block on `/case-studies` (dealers that also have a case study are a shade brighter). The rows show names only, with no logos, links or cities. With reduced motion the rows stop and wrap. To remove a dealer, delete the line.
+
 ## Partner payouts (as promised on the site)
 
 - **Setup share (€150)** and the **flat €800 on the yearly plan**: paid within 7 days after we receive the dealership's payment.

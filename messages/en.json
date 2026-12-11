@@ -961,6 +961,11 @@
       "ctaTitle": "Your searches. Your first message. Before everyone else.",
       "ctaText": "Send us one search link you already use. We run it for free and show you what Car Bot would have sent.",
       "ctaButton": "Run the free test"
+    },
+    "network": {
+      "label": "Dealers testing Car Bot",
+      "archiveTitle": "Dealers testing Car Bot right now",
+      "archiveNote": "Dealerships and importers testing parts of Car Bot with us. Named with their permission."
     }
   }
 }
