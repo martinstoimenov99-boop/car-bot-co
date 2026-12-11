@@ -16,7 +16,8 @@
       "earn": "Koliko zarađujete",
       "calculator": "Kalkulator",
       "becomePartner": "Postanite partner",
-      "partnerLogin": "Prijava za partnere"
+      "partnerLogin": "Prijava za partnere",
+      "caseStudies": "Studije slučaja"
     },
     "lang": {
       "label": "Jezik",
@@ -30,7 +31,8 @@
       "legalNav": "Pravne informacije",
       "privacy": "Privatnost",
       "terms": "Uslovi",
-      "cookies": "Kolačići"
+      "cookies": "Kolačići",
+      "caseStudies": "Studije slučaja"
     },
     "whatsappHello": "Zdravo Car Bot",
     "notFound": {
@@ -111,9 +113,18 @@
       "ctaSecondary": "Pogledajte kako radi",
       "imageAlt": "Polovni VW Passat parkiran na ulici u Nemačkoj noću",
       "stats": [
-        { "value": "20+", "label": "platformi pod prismotrom" },
-        { "value": "24/7", "label": "bez pauze, bez spavanja" },
-        { "value": "Minuti", "label": "od oglasa do Vaše poruke" }
+        {
+          "value": "20+",
+          "label": "platformi pod prismotrom"
+        },
+        {
+          "value": "24/7",
+          "label": "bez pauze, bez spavanja"
+        },
+        {
+          "value": "Minuti",
+          "label": "od oglasa do Vaše poruke"
+        }
       ]
     },
     "phone": {
@@ -217,7 +228,10 @@
           "title": "Preskače sve nepotrebno.",
           "body": "Trgovce, oštećena vozila (osim ako ih želite), prodavce koji ne žele ponude i vozila kojima je već pisao."
         },
-        { "title": "Brza provera cene", "body": "za svako vozilo, da znate da li vredi pozvati." }
+        {
+          "title": "Brza provera cene",
+          "body": "za svako vozilo, da znate da li vredi pozvati."
+        }
       ]
     },
     "door": {
@@ -474,9 +488,18 @@
       "ctaPrimary": "Postanite partner",
       "ctaSecondary": "Izračunajte zaradu",
       "stats": [
-        { "value": "150 €", "label": "po postavljanju" },
-        { "value": "50 €", "label": "svakog meseca, do 12 meseci" },
-        { "value": "0 €", "label": "tehničkog posla za Vas" }
+        {
+          "value": "150 €",
+          "label": "po postavljanju"
+        },
+        {
+          "value": "50 €",
+          "label": "svakog meseca, do 12 meseci"
+        },
+        {
+          "value": "0 €",
+          "label": "tehničkog posla za Vas"
+        }
       ]
     },
     "earn": {
@@ -633,7 +656,10 @@
     "partnerPage": "Nazad na stranicu za partnere",
     "steps": {
       "default": [
-        { "title": "Čitamo Vaše podatke", "body": "Proveravamo Vaše pretrage ili paket i pripremamo sve." },
+        {
+          "title": "Čitamo Vaše podatke",
+          "body": "Proveravamo Vaše pretrage ili paket i pripremamo sve."
+        },
         {
           "title": "Dobijate poruku od nas na WhatsApp-u",
           "body": "Da potvrdimo šta smo primili, odgovorimo na pitanja i dogovorimo sledeći korak sa Vama."
@@ -658,7 +684,10 @@
         }
       ],
       "plan": [
-        { "title": "Čitamo Vaše podatke", "body": "Proveravamo Vaš paket i pripremamo sve." },
+        {
+          "title": "Čitamo Vaše podatke",
+          "body": "Proveravamo Vaš paket i pripremamo sve."
+        },
         {
           "title": "Dobijate poruku od nas na WhatsApp-u",
           "body": "Sa linkom za plaćanje (kartica, bankovni prenos ili faktura) i terminom za razgovor o postavljanju."
@@ -865,6 +894,75 @@
       "contact": "Pitanja? Samo odgovorite na ovu poruku ili nam pišite na WhatsApp: {phone}",
       "signoff": "Tim Car Bota",
       "footer": "Dobijate ovu poruku jer ste se prijavili za partnerski program na getcarbot.co."
+    }
+  },
+  "caseStudies": {
+    "meta": {
+      "title": "Studije slučaja: auto-kuće sa Balkana koje su prve stigle do posla | Car Bot",
+      "description": "Kako je šest uvoznika vozila iz Severne Makedonije, Srbije, Albanije, Kosova i Bosne i Hercegovine uz Car Bot prvo pisalo prodavcima na mobile.de, AutoScout24 i Kleinanzeigen.",
+      "ogTitle": "Auto-kuće koje su prve stigle do posla.",
+      "ogSub": "Studije slučaja",
+      "detailTitle": "{name}: {stat} | Car Bot studija slučaja",
+      "detailOgSub": "Studija slučaja · {name}"
+    },
+    "anonymousName": "Uvoznik iz grada {city}",
+    "caseLabel": "Slučaj {n}",
+    "readCase": "Pročitajte slučaj",
+    "readCaseAria": "Pročitajte studiju slučaja: {name}",
+    "reported": "Prema podacima auto-kuće",
+    "disclaimer": "Rezultati su onakvi kakve je svaka auto-kuća prijavila tokom testiranja. Svaka auto-kuća i svako tržište su različiti, pa će i Vaši rezultati biti drugačiji. Car Bot nije povezan ni sa jednim ovde pomenutim oglasnikom.",
+    "counts": {
+      "dealers": "{count, plural, one {auto-kuća} few {auto-kuće} other {auto-kuća}}",
+      "countries": "{count, plural, one {zemlja} few {zemlje} other {zemalja}}",
+      "marketplaces": "{count, plural, one {oglasnik} few {oglasnika} other {oglasnika}}"
+    },
+    "home": {
+      "eyebrow": "Studije slučaja",
+      "title": "Auto-kuće koje su prestale da osvežavaju i počele prve da kupuju.",
+      "lead": "Uvoznici od Skoplja do Banjaluke testirali su Car Bot na oglasnicima koje već koriste. Prva poruka je odlazila sama. Evo šta se desilo posle.",
+      "carouselLabel": "Studije slučaja",
+      "prev": "Prethodna studija slučaja",
+      "next": "Sledeća studija slučaja",
+      "all": "Sve studije slučaja",
+      "trustLabel": "Testirano sa auto-kućama u"
+    },
+    "archive": {
+      "eyebrow": "Studije slučaja",
+      "title": "Auto-kuće koje su prve stigle do posla.",
+      "lead": "Šest uvoznika sa Balkana povezalo je Car Bot sa svojim pretragama na mobile.de, AutoScout24, Kleinanzeigen i drugim oglasnicima. Isti oglasnici, ista vozila. Razlika: njihova prva poruka stizala je do prodavca pre svih ostalih.",
+      "coverage": "Gde smo testirali",
+      "listTitle": "Sve studije slučaja",
+      "colDealer": "Auto-kuća",
+      "colResult": "Rezultat",
+      "colMarkets": "Oglasnici"
+    },
+    "detail": {
+      "breadcrumb": "Putanja",
+      "location": "Lokacija",
+      "marketplaces": "Oglasnici",
+      "focus": "Fokus",
+      "languages": "Pisao prodavcima na",
+      "keyResult": "Ključni rezultat",
+      "atAGlance": "Ukratko",
+      "toc": "Na ovoj stranici",
+      "challenge": "Izazov",
+      "solution": "Rešenje",
+      "results": "Rezultati",
+      "voice": "Njihovim rečima",
+      "flow": "Kako je radilo",
+      "timeline": "Hronologija",
+      "shiftLabel": "Šta se promenilo",
+      "before": "Pre",
+      "after": "Posle",
+      "quoteBy": "Vlasnik, {name}",
+      "quoteStatus": "Auto-kuća · {city}",
+      "takeaway": "Najvažnija pouka",
+      "translationNote": "Ova studija slučaja još nije prevedena, pa je prikazana na engleskom.",
+      "nextCase": "Sledeća studija slučaja",
+      "allCases": "Sve studije slučaja",
+      "ctaTitle": "Vaše pretrage. Vaša prva poruka. Pre svih ostalih.",
+      "ctaText": "Pošaljite nam jedan link pretrage koji već koristite. Testiramo ga besplatno i pokazujemo Vam šta bi Car Bot poslao.",
+      "ctaButton": "Pokrenite besplatan test"
     }
   }
 }

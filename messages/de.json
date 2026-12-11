@@ -16,7 +16,8 @@
       "earn": "Was Sie verdienen",
       "calculator": "Rechner",
       "becomePartner": "Partner werden",
-      "partnerLogin": "Partner-Login"
+      "partnerLogin": "Partner-Login",
+      "caseStudies": "Fallstudien"
     },
     "lang": {
       "label": "Sprache",
@@ -30,7 +31,8 @@
       "legalNav": "Rechtliches",
       "privacy": "Datenschutz",
       "terms": "Nutzungsbedingungen",
-      "cookies": "Cookies"
+      "cookies": "Cookies",
+      "caseStudies": "Fallstudien"
     },
     "whatsappHello": "Hallo Car Bot",
     "notFound": {
@@ -111,9 +113,18 @@
       "ctaSecondary": "So funktioniert es",
       "imageAlt": "Gebrauchter VW Passat nachts in einer deutschen Straße geparkt",
       "stats": [
-        { "value": "20+", "label": "Plattformen im Blick" },
-        { "value": "24/7", "label": "keine Pause, kein Schlaf" },
-        { "value": "Minuten", "label": "von der Anzeige bis zu Ihrer Nachricht" }
+        {
+          "value": "20+",
+          "label": "Plattformen im Blick"
+        },
+        {
+          "value": "24/7",
+          "label": "keine Pause, kein Schlaf"
+        },
+        {
+          "value": "Minuten",
+          "label": "von der Anzeige bis zu Ihrer Nachricht"
+        }
       ]
     },
     "phone": {
@@ -482,9 +493,18 @@
       "ctaPrimary": "Partner werden",
       "ctaSecondary": "Verdienst berechnen",
       "stats": [
-        { "value": "150 €", "label": "pro Einrichtung" },
-        { "value": "50 €", "label": "jeden Monat, bis zu 12 Monate" },
-        { "value": "0 €", "label": "Technikaufwand für Sie" }
+        {
+          "value": "150 €",
+          "label": "pro Einrichtung"
+        },
+        {
+          "value": "50 €",
+          "label": "jeden Monat, bis zu 12 Monate"
+        },
+        {
+          "value": "0 €",
+          "label": "Technikaufwand für Sie"
+        }
       ]
     },
     "earn": {
@@ -669,7 +689,10 @@
         }
       ],
       "plan": [
-        { "title": "Wir lesen Ihre Angaben", "body": "Wir prüfen Ihr Paket und machen alles bereit." },
+        {
+          "title": "Wir lesen Ihre Angaben",
+          "body": "Wir prüfen Ihr Paket und machen alles bereit."
+        },
         {
           "title": "Sie bekommen eine WhatsApp von uns",
           "body": "Mit dem Zahlungslink (Karte, Überweisung oder Rechnung) und einem Termin für Ihr Einrichtungsgespräch."
@@ -874,6 +897,75 @@
       "contact": "Fragen? Antworten Sie einfach auf diese E-Mail oder schreiben Sie uns auf WhatsApp: {phone}",
       "signoff": "Das Car-Bot-Team",
       "footer": "Sie erhalten diese E-Mail, weil Sie sich auf getcarbot.co für das Partnerprogramm beworben haben."
+    }
+  },
+  "caseStudies": {
+    "meta": {
+      "title": "Fallstudien: Händler vom Balkan, die zuerst beim Deal waren | Car Bot",
+      "description": "Wie sechs Autoimporteure aus Nordmazedonien, Serbien, Albanien, dem Kosovo und Bosnien und Herzegowina mit Car Bot als Erste an Verkäufer auf mobile.de, AutoScout24 und Kleinanzeigen geschrieben haben.",
+      "ogTitle": "Händler, die zuerst beim Deal waren.",
+      "ogSub": "Fallstudien",
+      "detailTitle": "{name}: {stat} | Car Bot Fallstudie",
+      "detailOgSub": "Fallstudie · {name}"
+    },
+    "anonymousName": "Importeur aus {city}",
+    "caseLabel": "Fall {n}",
+    "readCase": "Fall lesen",
+    "readCaseAria": "Fallstudie lesen: {name}",
+    "reported": "Laut Angaben des Händlers",
+    "disclaimer": "Die Ergebnisse stammen aus den Angaben der jeweiligen Händler während der Testphase. Jedes Autohaus und jeder Markt ist anders, daher werden auch Ihre Ergebnisse anders ausfallen. Car Bot ist mit keinem der hier genannten Marktplätze verbunden.",
+    "counts": {
+      "dealers": "{count, plural, one {Autohaus} other {Autohäuser}}",
+      "countries": "{count, plural, one {Land} other {Länder}}",
+      "marketplaces": "{count, plural, one {Marktplatz} other {Marktplätze}}"
+    },
+    "home": {
+      "eyebrow": "Fallstudien",
+      "title": "Händler, die nicht mehr aktualisieren, sondern zuerst kaufen.",
+      "lead": "Importeure von Skopje bis Banja Luka haben Car Bot auf den Marktplätzen getestet, die sie ohnehin nutzen. Die erste Nachricht ging von selbst raus. Das ist danach passiert.",
+      "carouselLabel": "Fallstudien",
+      "prev": "Vorherige Fallstudie",
+      "next": "Nächste Fallstudie",
+      "all": "Alle Fallstudien",
+      "trustLabel": "Getestet mit Händlern in"
+    },
+    "archive": {
+      "eyebrow": "Fallstudien",
+      "title": "Händler, die zuerst beim Deal waren.",
+      "lead": "Sechs Importeure vom Balkan haben Car Bot mit ihren Suchen auf mobile.de, AutoScout24, Kleinanzeigen und weiteren Marktplätzen verbunden. Gleiche Marktplätze, gleiche Autos. Der Unterschied: Ihre erste Nachricht war vor allen anderen beim Verkäufer.",
+      "coverage": "Wo wir getestet haben",
+      "listTitle": "Alle Fallstudien",
+      "colDealer": "Händler",
+      "colResult": "Ergebnis",
+      "colMarkets": "Marktplätze"
+    },
+    "detail": {
+      "breadcrumb": "Brotkrümelnavigation",
+      "location": "Standort",
+      "marketplaces": "Marktplätze",
+      "focus": "Schwerpunkt",
+      "languages": "Schrieb Verkäufern auf",
+      "keyResult": "Wichtigstes Ergebnis",
+      "atAGlance": "Auf einen Blick",
+      "toc": "Auf dieser Seite",
+      "challenge": "Die Herausforderung",
+      "solution": "Die Lösung",
+      "results": "Die Ergebnisse",
+      "voice": "In ihren Worten",
+      "flow": "So lief es ab",
+      "timeline": "Zeitverlauf",
+      "shiftLabel": "Was sich geändert hat",
+      "before": "Vorher",
+      "after": "Nachher",
+      "quoteBy": "Inhaber, {name}",
+      "quoteStatus": "Händler · {city}",
+      "takeaway": "Die wichtigste Erkenntnis",
+      "translationNote": "Diese Fallstudie ist noch nicht übersetzt und wird daher auf Englisch angezeigt.",
+      "nextCase": "Nächste Fallstudie",
+      "allCases": "Alle Fallstudien",
+      "ctaTitle": "Ihre Suchen. Ihre erste Nachricht. Vor allen anderen.",
+      "ctaText": "Schicken Sie uns einen Suchlink, den Sie schon nutzen. Wir testen ihn kostenlos und zeigen Ihnen, was Car Bot gesendet hätte.",
+      "ctaButton": "Kostenlosen Test starten"
     }
   }
 }

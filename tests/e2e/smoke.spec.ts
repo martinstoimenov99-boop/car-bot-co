@@ -454,6 +454,12 @@ test.describe("layout", () => {
     "/de/partners",
     "/en/thanks?type=yearly",
     "/en/privacy",
+    "/en/case-studies",
+    "/mk/case-studies",
+    "/de/case-studies/autoselect-europe",
+    "/mk/case-studies/braca-motors",
+    "/sr/case-studies/eurodrive",
+    "/sq/case-studies/auto-centar-petro",
   ]) {
     test(`no horizontal scroll at 360px: ${path}`, async ({ page }) => {
       await page.setViewportSize({ width: 360, height: 740 });
@@ -476,5 +482,71 @@ test.describe("layout", () => {
     const res = await page.goto("/mk/nema-takva-strana");
     expect(res?.status()).toBe(404);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Оваа страница веќе замина.");
+  });
+});
+
+test.describe("case studies", () => {
+  test("home carousel shows all six and the arrows move it", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto("/en");
+    const section = page.locator("#cases");
+    const track = section.getByRole("list", { name: "Case studies" });
+    await expect(track.getByRole("listitem")).toHaveCount(6);
+    const prev = section.getByRole("button", { name: "Previous case study" });
+    const next = section.getByRole("button", { name: "Next case study" });
+    await expect(prev).toBeDisabled();
+    await next.click();
+    await expect(prev).toBeEnabled();
+    expect(await track.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+    await section.getByRole("link", { name: /Read the case study: Auto Plac Vardar/ }).click();
+    await expect(page).toHaveURL(/\/en\/case-studies\/auto-plac-vardar$/);
+  });
+
+  test("archive lists every case study and links to it", async ({ page }) => {
+    await page.goto("/en/case-studies");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Dealers who got to the deal first.");
+    const rows = page.locator("main ol").first().getByRole("listitem");
+    await expect(rows).toHaveCount(6);
+    await page.getByRole("link", { name: /Read the case study: EuroDrive/ }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("marketplace notifications");
+    await expect(page.getByText("Did anyone see this listing?")).toBeVisible();
+  });
+
+  test("detail page: spec sheet, sections, quote, next case, JSON-LD", async ({ page }) => {
+    await page.goto("/en/case-studies/autoselect-europe");
+    await expect(page.getByRole("complementary", { name: "At a glance" })).toContainText("€10,000+");
+    for (const name of ["The challenge", "The solution", "The results", "In their words"])
+      await expect(page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name })).toBeAttached();
+    await expect(page.locator("blockquote")).toContainText("limited by the countries and languages");
+    await expect(page.getByText("As reported by the dealer")).toBeVisible();
+    const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(ld.some((j) => j.includes('"@type":"Article"'))).toBe(true);
+    await page.getByRole("link", { name: /Next case study/ }).click();
+    await expect(page).toHaveURL(/\/case-studies\/eurodrive$/);
+  });
+
+  test("translated in every language", async ({ page }) => {
+    const h1 = {
+      de: "Mehr als 10.000 € zusätzlicher Gewinn",
+      mk: "Повеќе од 10.000 € дополнителна заработка",
+      sq: "Mbi 10.000 € fitim shtesë",
+      sr: "Više od 10.000 € dodatne zarade",
+    };
+    for (const [locale, text] of Object.entries(h1)) {
+      await page.goto(`/${locale}/case-studies/autoselect-europe`);
+      await expect(page.getByRole("heading", { level: 1 })).toContainText(text);
+      await expect(page.getByText("This case study is not translated yet")).toHaveCount(0);
+    }
+  });
+
+  test("unknown case study is a 404", async ({ page }) => {
+    expect((await page.goto("/en/case-studies/does-not-exist"))?.status()).toBe(404);
+  });
+
+  test("sitemap lists the case studies", async ({ page }) => {
+    await page.goto("/sitemap.xml");
+    const xml = await page.content();
+    expect(xml).toContain("/en/case-studies/auto-plac-vardar");
+    expect(xml).toContain("/mk/case-studies</loc>");
   });
 });

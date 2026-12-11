@@ -3,7 +3,15 @@ import { notFound } from "next/navigation";
 import { LOCALES, LOCALE_LABELS, isLocale, type Locale } from "@/i18n/config";
 import { SITE_URL } from "./site";
 
-export type RoutePath = "/" | "/partners" | "/thanks" | "/privacy" | "/terms" | "/cookies";
+export type RoutePath =
+  | "/"
+  | "/partners"
+  | "/thanks"
+  | "/privacy"
+  | "/terms"
+  | "/cookies"
+  | "/case-studies"
+  | `/case-studies/${string}`;
 
 export function localizedUrl(locale: Locale, path: RoutePath) {
   return `${SITE_URL}/${locale}${path === "/" ? "" : path}`;
@@ -22,8 +30,9 @@ export function pageMetadata(opts: {
   title: string;
   description: string;
   noindex?: boolean;
+  type?: "website" | "article";
 }): Metadata {
-  const { locale, path, title, description, noindex } = opts;
+  const { locale, path, title, description, noindex, type = "website" } = opts;
   // Requests like /favicon.ico or /ads.txt land in [locale]; answer 404, not a crash.
   if (!isLocale(locale)) notFound();
   return {
@@ -31,7 +40,7 @@ export function pageMetadata(opts: {
     description,
     alternates: alternates(locale, path),
     openGraph: {
-      type: "website",
+      type,
       siteName: "Car Bot",
       title,
       description,

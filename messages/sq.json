@@ -16,7 +16,8 @@
       "earn": "Sa fitoni",
       "calculator": "Kalkulatori",
       "becomePartner": "Bëhuni partner",
-      "partnerLogin": "Hyrje për partnerët"
+      "partnerLogin": "Hyrje për partnerët",
+      "caseStudies": "Raste studimi"
     },
     "lang": {
       "label": "Gjuha",
@@ -30,7 +31,8 @@
       "legalNav": "Informacione ligjore",
       "privacy": "Privatësia",
       "terms": "Kushtet",
-      "cookies": "Cookie-t"
+      "cookies": "Cookie-t",
+      "caseStudies": "Raste studimi"
     },
     "whatsappHello": "Përshëndetje Car Bot",
     "notFound": {
@@ -111,9 +113,18 @@
       "ctaSecondary": "Shihni si funksionon",
       "imageAlt": "Një VW Passat i përdorur i parkuar në një rrugë në Gjermani natën",
       "stats": [
-        { "value": "20+", "label": "platforma në monitorim" },
-        { "value": "24/7", "label": "pa pushim, pa gjumë" },
-        { "value": "Minuta", "label": "nga shpallja te mesazhi juaj" }
+        {
+          "value": "20+",
+          "label": "platforma në monitorim"
+        },
+        {
+          "value": "24/7",
+          "label": "pa pushim, pa gjumë"
+        },
+        {
+          "value": "Minuta",
+          "label": "nga shpallja te mesazhi juaj"
+        }
       ]
     },
     "phone": {
@@ -477,9 +488,18 @@
       "ctaPrimary": "Bëhuni partner",
       "ctaSecondary": "Llogaritni fitimet tuaja",
       "stats": [
-        { "value": "150 €", "label": "për konfigurim" },
-        { "value": "50 €", "label": "çdo muaj, deri në 12 muaj" },
-        { "value": "0 €", "label": "punë teknike për ju" }
+        {
+          "value": "150 €",
+          "label": "për konfigurim"
+        },
+        {
+          "value": "50 €",
+          "label": "çdo muaj, deri në 12 muaj"
+        },
+        {
+          "value": "0 €",
+          "label": "punë teknike për ju"
+        }
       ]
     },
     "earn": {
@@ -872,6 +892,75 @@
       "contact": "Pyetje? Thjesht përgjigjuni këtij emaili ose na shkruani në WhatsApp: {phone}",
       "signoff": "Ekipi i Car Bot",
       "footer": "E merrni këtë email sepse aplikuat për programin e partnerëve në getcarbot.co."
+    }
+  },
+  "caseStudies": {
+    "meta": {
+      "title": "Raste studimi: tregtarë nga Ballkani që arritën të parët te marrëveshja | Car Bot",
+      "description": "Si gjashtë importues makinash nga Maqedonia e Veriut, Serbia, Shqipëria, Kosova dhe Bosnja e Hercegovina u shkruan të parët shitësve në mobile.de, AutoScout24 dhe Kleinanzeigen me Car Bot.",
+      "ogTitle": "Tregtarë që arritën të parët te marrëveshja.",
+      "ogSub": "Raste studimi",
+      "detailTitle": "{name}: {stat} | Rast studimi Car Bot",
+      "detailOgSub": "Rast studimi · {name}"
+    },
+    "anonymousName": "Importues nga {city}",
+    "caseLabel": "Rasti {n}",
+    "readCase": "Lexoni rastin",
+    "readCaseAria": "Lexoni rastin e studimit: {name}",
+    "reported": "Sipas tregtarit",
+    "disclaimer": "Rezultatet janë ashtu siç i raportoi secili tregtar gjatë testimit. Çdo autosallon dhe çdo treg është i ndryshëm, prandaj edhe rezultatet tuaja do të ndryshojnë. Car Bot nuk është i lidhur me asnjë platformë të përmendur këtu.",
+    "counts": {
+      "dealers": "{count, plural, one {autosallon} other {autosallone}}",
+      "countries": "{count, plural, one {vend} other {vende}}",
+      "marketplaces": "{count, plural, one {platformë} other {platforma}}"
+    },
+    "home": {
+      "eyebrow": "Raste studimi",
+      "title": "Tregtarë që ndaluan rifreskimin dhe filluan të blejnë të parët.",
+      "lead": "Importues nga Shkupi deri në Banja Llukë e testuan Car Bot në platformat që përdorin tashmë. Mesazhi i parë dilte vetë. Ja çfarë ndodhi më pas.",
+      "carouselLabel": "Raste studimi",
+      "prev": "Rasti i mëparshëm",
+      "next": "Rasti tjetër",
+      "all": "Të gjitha rastet",
+      "trustLabel": "Testuar me tregtarë në"
+    },
+    "archive": {
+      "eyebrow": "Raste studimi",
+      "title": "Tregtarë që arritën të parët te marrëveshja.",
+      "lead": "Gjashtë importues nga Ballkani e lidhën Car Bot me kërkimet e tyre në mobile.de, AutoScout24, Kleinanzeigen dhe të tjera. Të njëjtat platforma, të njëjtat makina. Ndryshimi: mesazhi i tyre i parë arrinte te shitësi para të gjithë të tjerëve.",
+      "coverage": "Ku testuam",
+      "listTitle": "Të gjitha rastet",
+      "colDealer": "Tregtari",
+      "colResult": "Rezultati",
+      "colMarkets": "Platformat"
+    },
+    "detail": {
+      "breadcrumb": "Navigimi",
+      "location": "Vendndodhja",
+      "marketplaces": "Platformat",
+      "focus": "Fokusi",
+      "languages": "U shkroi shitësve në",
+      "keyResult": "Rezultati kryesor",
+      "atAGlance": "Me një shikim",
+      "toc": "Në këtë faqe",
+      "challenge": "Sfida",
+      "solution": "Zgjidhja",
+      "results": "Rezultatet",
+      "voice": "Me fjalët e tyre",
+      "flow": "Si funksionoi",
+      "timeline": "Kronologjia",
+      "shiftLabel": "Çfarë ndryshoi",
+      "before": "Më parë",
+      "after": "Tani",
+      "quoteBy": "Pronari, {name}",
+      "quoteStatus": "Tregtar · {city}",
+      "takeaway": "Mësimi më i rëndësishëm",
+      "translationNote": "Ky rast studimi nuk është përkthyer ende, prandaj shfaqet në anglisht.",
+      "nextCase": "Rasti tjetër",
+      "allCases": "Të gjitha rastet",
+      "ctaTitle": "Kërkimet tuaja. Mesazhi juaj i parë. Para të gjithëve.",
+      "ctaText": "Na dërgoni një link kërkimi që e përdorni tashmë. E testojmë falas dhe ju tregojmë çfarë do të kishte dërguar Car Bot.",
+      "ctaButton": "Nisni testin falas"
     }
   }
 }

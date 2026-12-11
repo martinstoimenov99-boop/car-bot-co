@@ -413,3 +413,54 @@ html[lang="mk"] {
     transition: none !important;
   }
 }
+
+/* ---------- Case studies: brackets, corner marks, blueprint grid ---------- */
+/* Four L-shaped corner marks drawn with gradients, so any bg-* colour class still works. */
+@utility corners {
+  --corner: var(--color-accent);
+  --corner-len: 18px;
+  --corner-w: 2px;
+  background-image:
+    linear-gradient(var(--corner), var(--corner)), linear-gradient(var(--corner), var(--corner)),
+    linear-gradient(var(--corner), var(--corner)), linear-gradient(var(--corner), var(--corner)),
+    linear-gradient(var(--corner), var(--corner)), linear-gradient(var(--corner), var(--corner)),
+    linear-gradient(var(--corner), var(--corner)), linear-gradient(var(--corner), var(--corner));
+  background-repeat: no-repeat;
+  background-position:
+    top left,
+    top left,
+    top right,
+    top right,
+    bottom left,
+    bottom left,
+    bottom right,
+    bottom right;
+  background-size:
+    var(--corner-len) var(--corner-w),
+    var(--corner-w) var(--corner-len),
+    var(--corner-len) var(--corner-w),
+    var(--corner-w) var(--corner-len),
+    var(--corner-len) var(--corner-w),
+    var(--corner-w) var(--corner-len),
+    var(--corner-len) var(--corner-w),
+    var(--corner-w) var(--corner-len);
+}
+/* Faint 48px grid that fades out towards the bottom. */
+@utility blueprint {
+  background-image:
+    linear-gradient(rgba(242, 238, 231, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 238, 231, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, #000 30%, transparent 100%);
+}
+@utility mono {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

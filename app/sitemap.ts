@@ -1,10 +1,13 @@
 import type { MetadataRoute } from "next";
 import { LOCALES } from "@/i18n/config";
+import { CASE_STUDY_SLUGS } from "@/content/case-studies";
 import { alternates, localizedUrl, type RoutePath } from "@/lib/seo";
 
 const ROUTES: { path: RoutePath; priority: number }[] = [
   { path: "/", priority: 1 },
   { path: "/partners", priority: 0.8 },
+  { path: "/case-studies", priority: 0.8 },
+  ...CASE_STUDY_SLUGS.map((slug) => ({ path: `/case-studies/${slug}` as RoutePath, priority: 0.7 })),
   { path: "/privacy", priority: 0.2 },
   { path: "/terms", priority: 0.2 },
   { path: "/cookies", priority: 0.2 },

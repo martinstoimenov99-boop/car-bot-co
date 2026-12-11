@@ -7,7 +7,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const navLink = "hidden text-ink no-underline hover:text-accent-hover sm:inline";
 
-export async function Header({ variant }: { variant: "home" | "partners" | "thanks" }) {
+export async function Header({ variant }: { variant: "home" | "partners" | "thanks" | "cases" }) {
   const t = await getTranslations("common.nav");
   const portal = partnerPortalUrl();
   // On the partners page the anchors are local; on the thanks page they point to /partners.
@@ -28,6 +28,9 @@ export async function Header({ variant }: { variant: "home" | "partners" | "than
             <a href="#try" className={navLink}>
               {t("test")}
             </a>
+            <a href="#cases" className={navLink}>
+              {t("caseStudies")}
+            </a>
             <Link href="/partners" className={navLink}>
               {t("partners")}
             </Link>
@@ -37,6 +40,21 @@ export async function Header({ variant }: { variant: "home" | "partners" | "than
             <a href="#faq" className={navLink}>
               {t("faq")}
             </a>
+          </>
+        ) : variant === "cases" ? (
+          <>
+            <Link href="/" className={navLink}>
+              {t("forDealers")}
+            </Link>
+            <Link href="/case-studies" className={navLink}>
+              {t("caseStudies")}
+            </Link>
+            <Link href={{ pathname: "/", hash: "try" }} className={navLink}>
+              {t("test")}
+            </Link>
+            <Link href={{ pathname: "/", hash: "pricing" }} className={navLink}>
+              {t("pricing")}
+            </Link>
           </>
         ) : (
           <>
@@ -69,7 +87,7 @@ export async function Header({ variant }: { variant: "home" | "partners" | "than
           </a>
         )}
         <LanguageSwitcher variant="menu" />
-        {variant === "home" ? (
+        {variant === "home" || variant === "cases" ? (
           <a
             href={waLink()}
             aria-label={t("whatsappAria")}

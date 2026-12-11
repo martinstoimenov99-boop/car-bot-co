@@ -16,7 +16,8 @@
       "earn": "What you earn",
       "calculator": "Calculator",
       "becomePartner": "Become a partner",
-      "partnerLogin": "Partner login"
+      "partnerLogin": "Partner login",
+      "caseStudies": "Case studies"
     },
     "lang": {
       "label": "Language",
@@ -30,7 +31,8 @@
       "legalNav": "Legal",
       "privacy": "Privacy",
       "terms": "Terms",
-      "cookies": "Cookies"
+      "cookies": "Cookies",
+      "caseStudies": "Case studies"
     },
     "whatsappHello": "Hi Car Bot",
     "notFound": {
@@ -890,6 +892,75 @@
       "contact": "Questions? Just reply to this email or write to us on WhatsApp: {phone}",
       "signoff": "The Car Bot team",
       "footer": "You get this email because you applied to the partner program on getcarbot.co."
+    }
+  },
+  "caseStudies": {
+    "meta": {
+      "title": "Case studies: Balkan dealers who got to the deal first | Car Bot",
+      "description": "How six car importers from North Macedonia, Serbia, Albania, Kosovo and Bosnia and Herzegovina used Car Bot to write to sellers on mobile.de, AutoScout24 and Kleinanzeigen first.",
+      "ogTitle": "Dealers who got to the deal first.",
+      "ogSub": "Case studies",
+      "detailTitle": "{name}: {stat} | Car Bot case study",
+      "detailOgSub": "Case study · {name}"
+    },
+    "anonymousName": "Importer in {city}",
+    "caseLabel": "Case {n}",
+    "readCase": "Read the case",
+    "readCaseAria": "Read the case study: {name}",
+    "reported": "As reported by the dealer",
+    "disclaimer": "Results are as reported by each dealer during testing. Every dealership and every market is different, so your results will differ too. Car Bot is not affiliated with any marketplace named here.",
+    "counts": {
+      "dealers": "{count, plural, one {dealership} other {dealerships}}",
+      "countries": "{count, plural, one {country} other {countries}}",
+      "marketplaces": "{count, plural, one {marketplace} other {marketplaces}}"
+    },
+    "home": {
+      "eyebrow": "Case studies",
+      "title": "Dealers who stopped refreshing and started buying first.",
+      "lead": "Importers from Skopje to Banja Luka tested Car Bot on the marketplaces they already use. The first message went out on its own. Here's what happened next.",
+      "carouselLabel": "Case studies",
+      "prev": "Previous case study",
+      "next": "Next case study",
+      "all": "All case studies",
+      "trustLabel": "Tested with dealers in"
+    },
+    "archive": {
+      "eyebrow": "Case studies",
+      "title": "Dealers who got to the deal first.",
+      "lead": "Six importers from the Balkans connected Car Bot to their searches on mobile.de, AutoScout24, Kleinanzeigen and more. Same marketplaces, same cars. The difference: their first message reached the seller before everyone else's.",
+      "coverage": "Where we tested",
+      "listTitle": "All case studies",
+      "colDealer": "Dealer",
+      "colResult": "Result",
+      "colMarkets": "Marketplaces"
+    },
+    "detail": {
+      "breadcrumb": "Breadcrumb",
+      "location": "Location",
+      "marketplaces": "Marketplaces",
+      "focus": "Focus",
+      "languages": "Wrote to sellers in",
+      "keyResult": "Key result",
+      "atAGlance": "At a glance",
+      "toc": "On this page",
+      "challenge": "The challenge",
+      "solution": "The solution",
+      "results": "The results",
+      "voice": "In their words",
+      "flow": "How it ran",
+      "timeline": "Timeline",
+      "shiftLabel": "What changed",
+      "before": "Before",
+      "after": "After",
+      "quoteBy": "Owner, {name}",
+      "quoteStatus": "Dealer · {city}",
+      "takeaway": "The biggest takeaway",
+      "translationNote": "This case study is not translated yet, so it is shown in English.",
+      "nextCase": "Next case study",
+      "allCases": "All case studies",
+      "ctaTitle": "Your searches. Your first message. Before everyone else.",
+      "ctaText": "Send us one search link you already use. We run it for free and show you what Car Bot would have sent.",
+      "ctaButton": "Run the free test"
     }
   }
 }

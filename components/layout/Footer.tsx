@@ -6,7 +6,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const fineLink = "text-fine underline-offset-2 hover:text-accent-hover";
 
-export async function Footer({ variant }: { variant: "home" | "partners" | "thanks" | "legal" }) {
+export async function Footer({ variant }: { variant: "home" | "partners" | "thanks" | "legal" | "cases" }) {
   const t = await getTranslations("common");
   const portal = partnerPortalUrl();
   return (
@@ -23,7 +23,7 @@ export async function Footer({ variant }: { variant: "home" | "partners" | "than
             {t("footer.notAffiliated")}
           </>
         )}
-        {(variant === "partners" || variant === "legal") && (
+        {(variant === "partners" || variant === "legal" || variant === "cases") && (
           <>
             {" · "}
             <Link href="/" className={fineLink}>
@@ -36,6 +36,9 @@ export async function Footer({ variant }: { variant: "home" | "partners" | "than
         aria-label={t("footer.legalNav")}
         className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2"
       >
+        <Link href="/case-studies" className={fineLink}>
+          {t("footer.caseStudies")}
+        </Link>
         <Link href="/privacy" className={fineLink}>
           {t("footer.privacy")}
         </Link>

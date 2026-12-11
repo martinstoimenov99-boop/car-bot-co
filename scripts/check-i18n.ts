@@ -19,7 +19,9 @@ function flatten(obj: Json, prefix = "", out = new Map<string, Json>()) {
   return out;
 }
 
-const tokens = (s: string) => {
+const tokens = (raw: string) => {
+  // Plural/select branches ("one {country} other {countries}") are translated text, not arguments.
+  const s = raw.replace(/(?:zero|one|two|few|many|other|=\d+)\s*\{[^{}]*\}/g, "");
   const args = [...s.matchAll(/\{(\w+)(?:,|\})/g)].map((m) => `{${m[1]}}`);
   const tags = [...s.matchAll(/<(\w+)>/g)].map((m) => `<${m[1]}>`);
   const legal = [...s.matchAll(/\{\{([A-Z_]+)\}\}/g)].map((m) => `{{${m[1]}}}`);

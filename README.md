@@ -112,6 +112,20 @@ Copy lives in `messages/<locale>.json`, one namespace per area (`common`, `forms
 
 **Prices:** English shows `€3,000`; Macedonian shows `3.000 €` everywhere (copy and `lib/format.ts`).
 
+## Case studies
+
+Pages: `/<locale>/case-studies` (archive) and `/<locale>/case-studies/<slug>` (one per dealer). The homepage shows all of them in the carousel under "How the bot works", followed by a "Tested with dealers in" strip.
+
+- **Facts** (slug, name, country, marketplaces, languages, order): `content/case-studies/meta.ts`.
+- **Text** per language: `content/case-studies/copy/<locale>.ts`, one entry per slug (headline, hook, big stat, 3 metrics, challenge / solution / results, optional steps, timeline, before-after and extra block, quote, takeaway).
+- **Page labels** (buttons, section names, disclaimer): `caseStudies.*` in `messages/<locale>.json`.
+
+To add a case study: add an entry to `meta.ts`, write the English copy, then the other languages. If a language is missing, the page shows English with a note. `pnpm test` fails if a translation is missing a section or a figure differs from English. The sitemap, the OG image and the JSON-LD are generated automatically.
+
+**Anonymous dealer:** set `anonymous: true` in `meta.ts` and change the slug (it contains the name). Every page then shows "Importer in <city>", and the trust strip shows only the city.
+
+**Guardrails:** euro figures are always labelled "as reported by the dealer", with the disclaimer under each list and page. The trust strip uses plain text names, **not logos**. Only add a logo the dealer sent you and agreed to show.
+
 ## Partner payouts (as promised on the site)
 
 - **Setup share (€150)** and the **flat €800 on the yearly plan**: paid within 7 days after we receive the dealership's payment.

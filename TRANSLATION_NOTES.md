@@ -128,3 +128,13 @@ A commercial website aimed at Germany or Austria normally needs an **Impressum**
 ## Not translated (all languages)
 
 Car Bot, WhatsApp, Telegram, mobile.de, AutoScout24, Kleinanzeigen, Marktplaats, leboncoin, Subito, Facebook Marketplace, GDPR, AI, the German seller messages, the cookie name `NEXT_LOCALE`.
+
+## Case studies (all languages)
+
+The six case studies were translated from the English source in `content/case-studies/copy/en.ts` into `de.ts`, `mk.ts`, `sq.ts` and `sr.ts` (page labels are under `caseStudies.*` in `messages/`). Please read `/<locale>/case-studies` and at least two case pages per language. Points to check:
+
+1. **Term for "case study":** de "Fallstudie", mk "Студија на случај", sq "Rast studimi", sr "Studija slučaja". A shorter alternative is "Iskustva klijenata" / "Искуства од клиенти" / "Kundenstimmen", if you prefer that tone.
+2. **Place names** follow each language: mk "Скопје, Нови Сад, Приштина, Тирана, Бања Лука, Ниш"; sq "Shkup, Prishtinë, Tiranë, Banja Llukë, Nish"; sr "Skoplje, Priština, Banjaluka".
+3. **Quotes** are translations of what the dealers said in English. If a dealer said it in their own language, replace it with the original wording.
+4. **Serbian:** "Car Bota / Car Botom" declined like elsewhere on the site; "oglasnik" for marketplace.
+5. **Albanian:** "platformë" for marketplace, "autosallon" for dealership.

@@ -18,6 +18,7 @@ import {
   Safety,
 } from "@/components/home/Sections";
 import { FreeTestSection, Pricing, RoiSection } from "@/components/home/Interactive";
+import { HomeCaseStudies } from "@/components/case-studies/HomeCaseStudies";
 import { LeadFlowProvider } from "@/components/forms/LeadFlow";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { faqJsonLd, organizationJsonLd } from "@/lib/jsonld";
@@ -45,6 +46,7 @@ export default async function HomePage({ params }: Props) {
         <Ticker />
         <Missing />
         <Morning />
+        <HomeCaseStudies />
         <FreeTestSection />
         <EveryDay />
         <Door />
