@@ -19,16 +19,19 @@ export async function Ticker() {
     <section
       aria-label={t("label")}
       data-testid="ticker"
-      className="bg-ticker relative overflow-hidden border-y border-[#20262E]"
+      className="bg-ticker relative flex overflow-hidden border-y border-[#20262E]"
     >
-      <div className="bg-ticker text-accent absolute inset-y-0 left-0 z-[2] flex items-center px-4 text-xs font-bold tracking-[.08em] uppercase shadow-[12px_0_16px_#0B0D10]">
+      {/* A flex item, not an overlay, so a longer label (e.g. Macedonian) never covers the first item. */}
+      <div className="bg-ticker text-accent relative z-[2] flex max-w-[50%] shrink-0 items-center px-4 text-xs leading-tight font-bold tracking-[.08em] uppercase shadow-[12px_0_16px_#0B0D10] sm:max-w-none">
         {t("label")}
       </div>
       <p className="sr-only">{t("srNote")}</p>
-      <ul className="marquee m-0 list-none py-4 pr-0 pl-[150px]">
-        {row(false)}
-        {row(true)}
-      </ul>
+      <div className="min-w-0 flex-1 overflow-hidden">
+        <ul className="marquee m-0 list-none py-4 pr-0 pl-0">
+          {row(false)}
+          {row(true)}
+        </ul>
+      </div>
     </section>
   );
 }

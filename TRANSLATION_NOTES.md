@@ -138,3 +138,13 @@ The six case studies were translated from the English source in `content/case-st
 3. **Quotes** are translations of what the dealers said in English. If a dealer said it in their own language, replace it with the original wording.
 4. **Serbian:** "Car Bota / Car Botom" declined like elsewhere on the site; "oglasnik" for marketplace.
 5. **Albanian:** "platformë" for marketplace, "autosallon" for dealership.
+
+## Macedonian native review applied (December 2026)
+
+The review "getcarbot.co: Macedonian copy review and proposed translations" (Google Doc, 773 strings compared) was applied in full: all 290 proposed changes are now in `messages/mk.json` and `content/case-studies/copy/mk.ts`. Rows marked "Fine as is" were left untouched. Decisions from that review that now apply to all new Macedonian copy:
+
+- Polite **Вие** everywhere, including buttons and labels (Изберете, Прескокнете, Променете).
+- **платформа / платформи** for marketplaces (not „маркетплејси“), **автокуќа** for dealership („дилер“ only on the Partners page), **земји** (not „држави“), **под пазарната цена** (not „потценет“), **склучи зделка**, **известување** (not „ѕвони“).
+- Language names in lowercase („германски“); the case-study chips follow this for Macedonian.
+
+Two small leftovers, not covered by the review: the thank-you page step „Потоа Вашиот WhatsApp почнува да ѕвони.“ (`thanks.steps.*`) and the case study 01 SEO title, which is built from the on-page stat label („48 ч за да договорат две купувања“) and so differs slightly from the doc's „48 ч за две договорени купувања“.

@@ -61,6 +61,8 @@ export function languageNames(codes: string[], locale: Locale) {
   const names = new Intl.DisplayNames([LOCALE_LABELS[locale].htmlLang], { type: "language" });
   return codes.map((c) => {
     const n = names.of(c) ?? c;
+    // Macedonian writes language names in lowercase ("германски"), as the native review asked.
+    if (locale === "mk") return n.toLocaleLowerCase("mk");
     return n.charAt(0).toLocaleUpperCase(LOCALE_LABELS[locale].htmlLang) + n.slice(1);
   });
 }
